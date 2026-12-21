@@ -15,9 +15,14 @@ const everestHike = geom.value?.features[2] as Feature<LineString>
 
 <template>
   <DetailView>
+    <!-- sg:b_wzqxr4 #eedb8c -->
     <SGHeader>An Example Trip</SGHeader>
+    <!-- sg:b_efn50m #4261af -->
     <SGText>
-      <p>This is an example trip. It shows some of the things you can do.</p>
+      <p>
+        Wow, the publish step works. new content<br />This is an example trip. It shows some of the
+        things you can do.
+      </p>
       <p>
         You can create a new trip by running <em>npm run create-trip</em> and answering the
         questions.
@@ -29,7 +34,9 @@ const everestHike = geom.value?.features[2] as Feature<LineString>
         inside the trip you created.
       </p>
     </SGText>
+    <!-- sg:b_z6u888 #add343 -->
     <SGMapCutout :fit-bounds-geometry="geom" />
+    <!-- sg:b_y0svgh #bbc512 -->
     <SGGallery
       :list="[
         '20240906_112409.jpg',
@@ -41,7 +48,8 @@ const everestHike = geom.value?.features[2] as Feature<LineString>
         }
       ]"
       :add-photos-to-map="true"
-    ></SGGallery>
+    />
+    <!-- sg:b_3qr250 #4a30bf -->
     <SGText>
       <p>
         The gallery component is simple, and can take a list of image names or objects. Use objects
@@ -58,7 +66,9 @@ const everestHike = geom.value?.features[2] as Feature<LineString>
         the <em>fit-only-to-indexes</em> option.
       </p>
     </SGText>
+    <!-- sg:b_bazcmq #b4c406 -->
     <SGMapCutout :fit-bounds-geometry="geom" :fit-only-to-indexes="[1]" />
+    <!-- sg:b_hy3cka #cdd34e -->
     <SGText>
       <p>
         The third thing we did was hike up a mountain. We can show the mountain with the Orbit view.
@@ -66,15 +76,19 @@ const everestHike = geom.value?.features[2] as Feature<LineString>
         pitch.
       </p>
     </SGText>
-    <SGMapOrbit :center="[86.925, 27.9881]" :satellite="true" :pitch="50" />
+    <!-- sg:b_loobax #eb007b -->
+    <SGMapOrbit :center="[86.925, 27.9881]" :pitch="50" :satellite="true" />
+    <!-- sg:b_vs2sv0 #0b699e -->
     <SGText>
       <p>
         Before I climbed Mt Everest, I listened to my favourite song get me in the mood. You can
         embed songs from Spotify or Bandcamp. You can get the url from the sharing link for the
         song, just remove the start and end of the url.
-      </p></SGText
-    >
+      </p>
+    </SGText>
+    <!-- sg:b_amu2mm #064b4b -->
     <SpotifyEmbed url="track/54h1RKrrFJDsNOfhwmqu9o" :small="true" />
+    <!-- sg:b_n1e5bp #6c0809 -->
     <SGText>
       <p>
         Here's my whole hike. I can also hide the other parts of my journey that haven't happened
@@ -85,15 +99,18 @@ const everestHike = geom.value?.features[2] as Feature<LineString>
       </p>
       <p>We're also showing contour lines and hillshading in the view below.</p>
     </SGText>
+    <!-- sg:b_t8iotv #c2994e -->
     <SGMapCutout
       :fit-bounds-geometry="geom"
-      :reveal="2"
       :fit-only-to-indexes="[2]"
+      :reveal="2"
       :satellite="'contours'"
     />
+    <!-- sg:b_iylps3 #468f2a -->
     <SGText>
       <p>We can also follow a path, useful for showing a hike for example.</p>
     </SGText>
+    <!-- sg:b_ucoew0 #24afa2 -->
     <SGMapFollow
       :geometry="everestHike"
       :follow="true"
@@ -102,10 +119,9 @@ const everestHike = geom.value?.features[2] as Feature<LineString>
       :follow-zoom="13"
       :no-pre-scroll="true"
     />
+    <!-- sg:b_9zzj7z #a306df -->
     <SGText>
-      <p>
-        That's it for this demo trip. Find more examples by looking through published blogs.
-      </p></SGText
-    >
+      <p>That's it for this demo trip. Find more examples by looking through published blogs.</p>
+    </SGText>
   </DetailView>
 </template>
